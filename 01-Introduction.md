@@ -41,5 +41,5 @@ The basic documentation for each tag can be found in the javadoc files that are 
 
 ### Config file
 
-The generator requires two iputs: the template files and their matching config values file.  One is meaningless without the other.  The config values 
+The generator requires two iputs: the template files and their matching config values file.  One is meaningless without the other.  The config values have multiple aspects: some are directly substituted into the template output, some serve as flag values to control generation, and overall, the config values have a structure that mimics what they are describing.  For example, a config value file describing a database will have table nodes, the table nodes will have column nodes and the column nodes will have flags such as "isPrimaryKey" and sub-nodes like "foreignKey" that describe relationships to other tables.  An API config will have function nodes, function nodes will have parameter nodes, etc.
 
