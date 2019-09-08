@@ -8,6 +8,6 @@ Probably the most important one is the one *required* element for a template: th
 
     %%HEADER%% openingDelimiter=<% closingDelimiter=%>
 
-NOTE! - Unlike the other tags, the format of this line is strict!  Whatever is after the '=' is included in the delimiter, so quotes should not be used (unless you want them as part of the delimiters).
+NOTE! - Unlike the other tags, the format of this line is strict!  No spaces are allowed around the '=' and whatever is after the '=' is included in the delimiter, so quotes should not be used (unless you want them as part of the delimiters).
 
 The header record lets you tell the parser what delimiters to look for in the rest of the template.  Every tag needs an opening and closing delimiter so that the parser can separate them from other text in the template. But since one of my major goals for this generator was that it not be (computer) language specific, I had to have a way to specify delimiters that might need to be different for each language that a template might be written for. And it couldn't be limited to just one character each, or even two, because different characters or character sequences might be part of the target language.  You have to be able to create delimiters that won't ever be in valid code. And the opening and closing delimiters don't have to be like each other in any way if you don't want, or if there are conflicts with the language. 
