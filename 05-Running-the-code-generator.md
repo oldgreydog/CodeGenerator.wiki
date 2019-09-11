@@ -1,4 +1,6 @@
-Most people will only need the executable release provided in the releases page of the project.  The code_generator.zip file contains everything needed to run the generator as well as the examples.  The javadocs are in a separate zip file.
+Most people will only need the executable release provided in the releases page of the project.  The code_generator.zip file contains everything needed to run the generator as well as the examples.  The javadocs are in a separate zip file.  In the `examples/codegenerator` folder there is a (Linux) batch file named `generate_all` that will call the generator for all of the example sub-directories below it.  I don't have a Windows machine to test with, so you'll have to tweak that file for now.  I'll try to add a Windows version later.
+
+### Using the release files
 
 Extract the code_generator.zip file in the directory of your choice.  I have included the Linux (generate) and Windows (generate.cmd) batch files that you can use in your batch files to run the generator.  Here's an example Linux batch file that calls this generate (assuming that you put the code generator at /home/yourname/dev):
 
