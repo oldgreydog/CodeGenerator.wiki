@@ -11,28 +11,34 @@ Here are the first tier, core tags:
 * header
 * text
 * config variable
-* foreach
+* forEach
 * file
 * if-elseif-else
 
 The second tier tags are:
 
-* custom code block
+* customCode
 * first-else
 * type convert
-* tab [settings, marker, stop]
+* tabSettings
+* tabMarker
+* tabStop
 * variable block
 * counter
+* counterVariable
+* include
 
 The third tier (i.e. rarely used) tags are:
 
-* decrement counter
-* outer context (and eval)
+* --counter (decrement)
+* ++counter (increment)
+* outerContext 
+* outerContextEval
 
 And finally, the totally optional text formatting tags:
 
-* camel case
-* first letter to lower case
+* camelCase
+* firstLetterToLowerCase
 
 The first tier tags are the ones that you will absolutely have to use to get started creating templates.  The second tier tags will give you much more control over the code generation.  You may never need the the third tier or optional tags.
 
