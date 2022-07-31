@@ -10,7 +10,7 @@ Here are the first tier, core tags:
 
 * header
 * text
-* config variable
+* "config value" (the only tag that uses a config value name instead of a tag name like the rest of the tags)
 * forEach
 * file
 * if-elseif-else
@@ -19,7 +19,7 @@ The second tier tags are:
 
 * customCode
 * first-else
-* type convert
+* typeConvert
 * tabSettings
 * tabMarker
 * tabStop
