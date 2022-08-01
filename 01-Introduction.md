@@ -1,15 +1,18 @@
 ## Introduction
 
-I built this code generator because I couldn't find anything that would generate whatever code I wanted the way that I wanted. Even now, more than fifteen years later, most of the generators you will find are only able to output very specific files for very specific uses. This generator, on the other hand, should be thought of more as text generator than just a code generator.
+I built this code generator because I couldn't find anything that would generate whatever code I wanted the way that I wanted. Even now, more than seventeen years later, most of the generators you will find are only able to output very specific files for very specific uses. This generator, on the other hand, should be thought of more as text generator than just a code generator.
 
 To be honest, though, there is a downside.  To take advantage of code generation, you will have to learn what is something like a markup/programming language.  The silver lining is that the "language" is pretty small.
 
 ### Template markup tags
 
+This is a quick listing of the tags to give you an idea what order you might want to focus on them.  I've divided them into tiers from "always used" to "maybe?".
+
 Here are the first tier, core tags:
 
 * header
 * text
+* file
 * "config value" (the only tag that uses a config value name instead of a tag name like the rest of the tags)
 * forEach
 * file
@@ -42,7 +45,7 @@ And finally, the totally optional text formatting tags:
 
 The first tier tags are the ones that you will absolutely have to use to get started creating templates.  The second tier tags will give you much more control over the code generation.  You may never need the the third tier or optional tags.
 
-The basic documentation for each tag can be found in the javadoc files that are included in the release doc.zip file.  This wiki will try to explain the higher-level concepts about using the tags to build templates.  The examples will let you see working usage of most, if not all, of the tags that you can modify and regenerate to see things change.
+The basic documentation for each tag can be found in the javadoc files that are included in the release *_javadoc.zip file.  This wiki will try to explain the higher-level concepts about using the tags to build templates.  The examples will let you see working usage of most, if not all, of the tags that you can modify and regenerate to see things change.
 
 
 ### Config file
